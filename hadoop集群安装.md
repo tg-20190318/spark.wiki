@@ -229,6 +229,7 @@ hserver3
    * 测试hadoop
      `http://192.168.119.128:50070/`
      应该有的端口：50070、8080
-   
+   * 其他安装参考：<br>
+     https://blog.csdn.net/JavaMoo/article/details/77175579
 
 
