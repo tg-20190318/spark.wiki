@@ -59,5 +59,6 @@
     sh /opt/soft/spark-2.4.0-bin-hadoop2.7/sbin/start-all.sh<br>
   * jps检查启动状态：<br>
     master上需要有master进程，slave上需要有worker进程
-  
+  * 其他安装文档参考：<br>
+    https://blog.csdn.net/qq_21153619/article/details/81866422
    
