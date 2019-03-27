@@ -7,6 +7,7 @@
   > *  spark-2.4.0-bin-hadoop2.7.tar.gz  进行任务密集计算，下载最新的spark安装包，但是需要下载对应得hadoop安装包，
   > 否则会出现很多异常   
   > *  hadoop-2.7.7.tar.gz 需要使用到hdfs分布式存储，下载对应的hadoop安装包 ，需要搭建hadoop集群环境，hadoop集群搭建详见：
+  >    https://github.com/tg-20190318/spark/wiki/hadoop%E6%9C%BA%E5%99%A8%E5%AE%89%E8%A3%85
   > *  jak1.8 安装并配置好
   > *  scala-2.12.8.tgz 应为spark运行需要scala环境所以必须要安装并配置
 * ## 前提配置
