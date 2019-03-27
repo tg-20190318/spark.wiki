@@ -10,16 +10,16 @@
   > *  jak1.8 安装并配置好
   > *  scala-2.12.8.tgz 应为spark运行需要scala环境所以必须要安装并配置
 * ## 前提配置
-  * 规划好服务器以及配置:<br>
+  > * 规划好服务器以及配置:<br>
     192.168.1.111  master  rom[12g] ram[95g]<br>
     192.168.1.112  slave1  rom[12g] ram[95g]<br>
     192.168.1.113  slave2  rom[12g] ram[95g]<br>
-  * 3台服务器配置好免密登陆：<br>
+  > * 3台服务器配置好免密登陆：<br>
     创建私钥：`ssh-keygen -t rsa`<br>
     相互复制公钥：`ssh-copy-id -i ~/.ssh/id_rsa.pub root@master`<br>
-  * 3台服务器配置好hosts
-  * 3台服务器都要关闭防火墙和seliunx
-  * 环境变量配置，3台机都是一样的，安装解压目录全部一致：
+  > * 3台服务器配置好hosts
+  > * 3台服务器都要关闭防火墙和seliunx
+  > * 环境变量配置，3台机都是一样的，安装解压目录全部一致：
 
   `#java config`<br>
   `export JAVA_HOME=/opt/soft/jdk1.8.0_201`<br>
