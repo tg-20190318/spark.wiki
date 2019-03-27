@@ -56,9 +56,10 @@
     `slave1`<br>
     `slave2`<br>
   * 复制3台机上的spark配置，保持一致
-  * 启动spark集群环境
-    在主节点上：sh /opt/soft/spark-2.4.0-bin-hadoop2.7/sbin/start-all.sh
-  * jps检查启动状态：
+  * 启动spark集群环境<br>
+    在主节点上：<br>
+    sh /opt/soft/spark-2.4.0-bin-hadoop2.7/sbin/start-all.sh<br>
+  * jps检查启动状态：<br>
     master上需要有master进程，slave上需要有worker进程
   
    
