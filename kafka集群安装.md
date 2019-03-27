@@ -20,16 +20,20 @@
 `server.3=192.168.1.104:4003:5003`<br>
 * 开始启动每个zookeeper节点
 sh /opt/soft/zookeeper-cluster/z1-3.4.13/bin/zkServer.sh
-* 开始安装kafka_2.10-0.10.1.1
+* 开始安装kafka_2.10-0.10.1.1<br>
   tar -zxvf kafka_2.10-0.10.1.1
 * 修改/opt/soft/kafka-cluster_2.10-0.10.1.1/k1/config中配置文件：
 server.properties：
 添加配置：
-broker.id=1   //每台机器都要修改不一致的id号
-port=9091   //如果在同一台机则端口号不能一致
-host.name=192.168.1.104  //配置正确的主机ip
-listeners=PLAINTEXT://192.168.1.104:9091
-log.dirs=/opt/soft/kafka-cluster_2.10-0.10.1.1/k1/data/kafka-logs    //这个一定要修改，默认会重复导致启动失败
-zookeeper.connect=192.168.1.104:2181,92.168.1.104:2182,92.168.1.104:2183   //配置zookeeper集群地址
+`broker.id=1   //每台机器都要修改不一致的id号`<br>
+`port=9091   //如果在同一台机则端口号不能一致`<br>
+`host.name=192.168.1.104  //配置正确的主机ip`<br>
+`listeners=PLAINTEXT://192.168.1.104:9091`<br>
+`log.dirs=/opt/soft/kafka-cluster_2.10-0.10.1.1/k1/data/kafka-logs    //这个一定要修改，默认会重复导致启动失败`<br>
+`zookeeper.connect=192.168.1.104:2181,92.168.1.104:2182,92.168.1.104:2183   //配置zookeeper集群地址`<br>
 * zookeeper.properties修改：
 clientPort=2181  //每台机都不能一致
+
+* 复制到三台机，除了端口号、broker.id需要修改，其他保持一致
+* 启动kafka,分别启动：<br>
+  sh /opt/soft/kafka-cluster_2.10-0.10.1.1/k1/bin/kafka-server-start.sh ../config/server.properties<
